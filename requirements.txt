@@ -1,0 +1,13 @@
+# Super Baixador de Vídeos - Dependências
+
+# Biblioteca principal para download de vídeos (suporta YouTube, Vimeo, Facebook, Instagram, TikTok, etc.)
+yt-dlp>=2023.7.6
+
+# Interface gráfica (já vem com Python, mas listando para referência)
+# tkinter - biblioteca padrão do Python para GUI
+
+# Dependências opcionais para melhor compatibilidade
+requests>=2.31.0
+urllib3>=2.0.0
+selenium>=4.15.2
+webdriver-manager>=4.0.1
